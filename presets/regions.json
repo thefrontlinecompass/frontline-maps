@@ -1,0 +1,17 @@
+{
+  "europe": { "bbox": [-12, 34, 50, 66], "highlight": ["UKR", "RUS"], "label": "Europe and the war in Ukraine" },
+  "ukraine": { "bbox": [21.5, 43.8, 41.5, 53.2], "highlight": ["UKR", "RUS"], "label": "Ukraine" },
+  "eastern-ukraine": { "bbox": [33.5, 46.2, 40.8, 50.6], "highlight": ["UKR", "RUS"], "label": "Eastern Ukraine (Donbas, Kharkiv, Zaporizhzhia)" },
+  "southern-ukraine": { "bbox": [29.0, 44.0, 37.5, 48.4], "highlight": ["UKR", "RUS"], "label": "Southern Ukraine and Crimea" },
+  "crimea-kerch": { "bbox": [32.0, 44.0, 38.8, 46.6], "highlight": ["UKR", "RUS"], "label": "Crimea and the Kerch Strait" },
+  "black-sea": { "bbox": [26.5, 40.2, 42.5, 47.8], "highlight": ["UKR", "RUS"], "label": "Black Sea" },
+  "kursk-belgorod": { "bbox": [33.0, 49.0, 39.8, 52.8], "highlight": ["UKR", "RUS"], "label": "Kursk, Belgorod and the northern border" },
+  "baltics": { "bbox": [18.0, 53.0, 31.5, 60.5], "highlight": ["EST", "LVA", "LTU"], "label": "Baltic states and Kaliningrad" },
+  "kaliningrad": { "bbox": [18.5, 53.6, 23.5, 55.6], "highlight": ["RUS"], "label": "Kaliningrad and the Suwalki Gap" },
+  "finland-border": { "bbox": [20.0, 59.0, 34.5, 70.2], "highlight": ["FIN"], "label": "Finland–Russia border" },
+  "poland-belarus": { "bbox": [19.0, 50.0, 33.0, 56.5], "highlight": ["POL", "BLR"], "label": "Poland, Belarus and the Lithuanian border" },
+  "moldova": { "bbox": [25.5, 45.0, 31.5, 48.7], "highlight": ["MDA"], "label": "Moldova and Transnistria" },
+  "caucasus": { "bbox": [36.0, 38.0, 51.0, 45.5], "highlight": ["GEO", "ARM", "AZE"], "label": "South Caucasus" },
+  "russia": { "bbox": [20.0, 40.0, 100.0, 72.0], "highlight": ["RUS"], "label": "Russia (European and Siberian)" },
+  "arctic-north": { "bbox": [10.0, 64.0, 60.0, 74.5], "highlight": ["NOR", "FIN", "RUS"], "label": "Barents Sea and the High North" }
+}

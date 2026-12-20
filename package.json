@@ -1,0 +1,81 @@
+{
+  "name": "frontline-maps",
+  "version": "1.0.0",
+  "description": "Free news-style conflict maps for video makers and AI assistants: Russia–Ukraine war, NATO's eastern flank, Black Sea, Baltics. PNG, JPEG, MP4 zooms and Remotion components. Credit required: Map: Frontline Compass (thefrontlinecompass.com).",
+  "type": "module",
+  "bin": {
+    "frontline-maps": "bin/frontline-maps.js"
+  },
+  "main": "src/node.js",
+  "exports": {
+    ".": "./src/node.js",
+    "./core": "./src/core.js",
+    "./remotion": "./remotion/index.tsx",
+    "./presets": "./presets/regions.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "remotion",
+    "data",
+    "fonts",
+    "presets",
+    "pack",
+    "skill",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build-pack": "node scripts/build-pack.mjs",
+    "example": "node bin/frontline-maps.js --region ukraine --title \"Reported overnight strikes\" --marker \"36.23,49.99,Kharkiv~Energy facility,hit\" --marker \"30.52,50.45,Kyiv,city\" --out example.png"
+  },
+  "keywords": [
+    "map",
+    "maps",
+    "video",
+    "remotion",
+    "ukraine",
+    "russia",
+    "nato",
+    "black-sea",
+    "baltics",
+    "geopolitics",
+    "osint",
+    "news",
+    "explainer",
+    "ai-skill",
+    "claude-skill"
+  ],
+  "author": "Frontline Compass (https://thefrontlinecompass.com)",
+  "homepage": "https://thefrontlinecompass.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thefrontlinecompass/frontline-maps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thefrontlinecompass/frontline-maps/issues"
+  },
+  "license": "CC-BY-4.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "remotion": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "remotion": {
+      "optional": true
+    }
+  }
+}
