@@ -1,5 +1,7 @@
 # frontline-maps
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25494807.svg)](https://doi.org/10.5281/zenodo.25494807)
+
 **Free, broadcast-style maps for videos about the Russia–Ukraine war, NATO's eastern flank, the Black Sea and the Baltics.**
 Still images, vertical shorts, camera zoom-in clips and Remotion scenes, from one command, with an AI-assistant skill included.
 
@@ -10,6 +12,12 @@ Made by [Frontline Compass](https://thefrontlinecompass.com), an independent new
 | Zoom-in clip | Vertical short |
 |---|---|
 | ![Zoom from Europe into the Black Sea](examples/zoom-black-sea.gif) | <img src="examples/vertical-kerch.jpg" width="260" alt="Vertical map of the Kerch Strait"> |
+
+## How to cite
+
+Kell, A. (2026). *frontline-maps: free news-style conflict maps for video makers* [Computer software]. Frontline Compass. Zenodo. https://doi.org/10.5281/zenodo.25494807
+
+Maps you publish still need the on-screen credit described below.
 
 ## Free to use, with credit
 
