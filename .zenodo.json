@@ -1,0 +1,30 @@
+{
+  "title": "frontline-maps: free news-style conflict maps for video makers",
+  "upload_type": "software",
+  "description": "<p>Free news-style conflict maps of the Russia–Ukraine war, NATO's eastern flank, the Black Sea and the Baltics for video makers and AI assistants. Command-line tool, Node.js library and Remotion components that render PNG/JPEG maps and MP4 zooms from Natural Earth data, plus a ready-made pack of 15 regional maps.</p><p>Licence CC BY 4.0; credit required: Map: Frontline Compass (https://thefrontlinecompass.com).</p>",
+  "creators": [
+    {
+      "name": "Kell, Adrian",
+      "affiliation": "Frontline Compass"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "maps",
+    "cartography",
+    "Ukraine",
+    "NATO",
+    "Black Sea",
+    "Remotion",
+    "video",
+    "OSINT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thefrontlinecompass.com/maps-for-video/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
